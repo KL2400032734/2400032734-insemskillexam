@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KL Student — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="name">Your Name</h1>
+      <p class="tagline">Student • Web Developer • Designer</p>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="hero container">
+      <div class="hero-text">
+        <h2>About Me</h2>
+        <p>
+          Short description: I am a KL student learning web development. I enjoy building responsive UI and solving problems.
+        </p>
+      </div>
+      <div class="hero-photo">
+        <div class="avatar" aria-hidden="true">Avatar</div>
+ </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Project One</h3>
+          <p>Short description of project one. Tech: HTML, CSS, JS.</p>
+          <a href="#" class="btn">View</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Project Two</h3>
+          <p>Short description of project two. Tech: React, Node.</p>
+          <a href="#" class="btn">View</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Project Three</h3>
+          <p>Short description of project three.</p>
+          <a href="#" class="btn">View</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sai Deepthi — KL Student Portal</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+
+
